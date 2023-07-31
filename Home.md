@@ -10,3 +10,10 @@ Data security and privacy risks that is if the book is not properly secured, the
 
 
 **ASSIGNMENT TWO**
+
+
+**A CLASS DIAGRAM**
+
+
+
+
