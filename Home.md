@@ -24,5 +24,8 @@ Data security and privacy risks that is if the book is not properly secured, the
 
 ![USE CASE DIAGRAM](https://github.com/collyK/mini-address-book-/blob/main/Use%20case%20diagram.png)
 
+**5.SEQUENCE DIAGRAM**
+
+
 
 
