@@ -26,6 +26,8 @@ Data security and privacy risks that is if the book is not properly secured, the
 
 **5.SEQUENCE DIAGRAM**
 
+![SEQUENCE DIAGRAM](https://github.com/collyK/mini-address-book-/blob/main/sequence%20diagram.png)
+
 
 
 
