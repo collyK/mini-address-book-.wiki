@@ -20,7 +20,8 @@ Data security and privacy risks that is if the book is not properly secured, the
 **3.FLOWCHART**
 ![flowchart](https://github.com/collyK/mini-address-book-/blob/main/Flowchartt.png)
 
-4.**USE CASE DIAGRAM**
+**4. USE CASE DIAGRAM**
+
 ![USE CASE DIAGRAM](https://github.com/collyK/mini-address-book-/blob/main/Use%20case%20diagram.png)
 
 
