@@ -12,7 +12,7 @@ Data security and privacy risks that is if the book is not properly secured, the
 **ASSIGNMENT TWO**
 
 **1.CLASS DIAGRAM**
-![CLASS DIAGRAM](https://github.com/collyK/mini-address-book-/blob/main/class%20diagram.png)
+![CLASS DIAGRAM](https://github.com/collyK/mini-address-book-/blob/main/Class%20diagram%20(2).png)
 
 **2.STRUCTURAL MODEL**
 ![SRUCTURAL MODEL](https://github.com/collyK/mini-address-book-/blob/main/s.png)
