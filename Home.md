@@ -19,6 +19,7 @@ Data security and privacy risks that is if the book is not properly secured, the
 ![SRUCTURAL MODEL](https://github.com/collyK/mini-address-book-/blob/main/s.png)
 
 **3.FLOWCHART**
+
 ![flowchart](https://github.com/collyK/mini-address-book-/blob/main/Flow%20chart.png)
 
 **4. USE CASE DIAGRAM**
